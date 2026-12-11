@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" width="600" height="660" role="img" aria-labelledby="t d">
+  <title id="t">Away shirt 1994, cream with a clay red sleeve</title>
+  <desc id="d">Flat duotone illustration of a cream away football shirt with clay red sleeves, a dark collar and the number 94.</desc>
+  <defs><clipPath id="c"><path d="M250,96 L350,96 C378,96 396,104 410,116 L470,178 L438,286 L398,270 L398,560 Q398,584 374,584 L226,584 Q202,584 202,560 L202,270 L162,286 L130,178 L190,116 C204,104 222,96 250,96 Z"/></clipPath></defs>
+  <rect width="600" height="660" fill="#F5F1E8"/>
+  <g>
+    <path d="M250,96 L350,96 C378,96 396,104 410,116 L470,178 L438,286 L398,270 L398,560 Q398,584 374,584 L226,584 Q202,584 202,560 L202,270 L162,286 L130,178 L190,116 C204,104 222,96 250,96 Z" fill="#E8E2D4" stroke="#C9C0AC" stroke-width="3"/>
+    <g clip-path="url(#c)"><rect x="120" y="300" width="380" height="70" fill="#B4552D" opacity=".92"/></g>
+    <path d="M250,96 C282,140 318,140 350,96 C318,114 282,114 250,96 Z" fill="#12100E"/>
+    <path d="M250,96 C282,140 318,140 350,96" fill="none" stroke="#B4552D" stroke-width="5"/>
+    <path d="M470,178 L438,286 L400,272 L432,166 Z" fill="#B4552D" opacity=".92"/>
+    <path d="M130,178 L162,286 L200,272 L168,166 Z" fill="#B4552D" opacity=".92"/>
+    <g clip-path="url(#c)"><rect x="202" y="548" width="196" height="14" fill="#B4552D" opacity=".5"/></g>
+    <text x="300" y="380" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif"
+          font-size="132" font-weight="700" fill="#2A2620" letter-spacing="-2">94</text>
+    <text x="300" y="478" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif"
+          font-size="24" font-weight="600" letter-spacing="7" fill="#2A2620" opacity=".9">AWAY 1994</text>
+  </g>
+  <text x="300" y="626" text-anchor="middle" font-family="Consolas, monospace" font-size="18"
+        fill="#7A7568" letter-spacing="3">AWAY 1994</text>
+</svg>
