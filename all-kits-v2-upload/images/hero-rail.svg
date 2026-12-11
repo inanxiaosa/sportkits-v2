@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="ht hd">
+  <title id="ht">Three shirts on a rail in a small shop</title>
+  <desc id="hd">A charcoal room with a rail holding a cream away shirt, a dark olive third shirt and a bone home shirt.</desc>
+  <rect width="1200" height="640" fill="#12100E"/>
+  <rect y="500" width="1200" height="140" fill="#0B0A09"/>
+  <rect x="70" y="132" width="1060" height="8" rx="4" fill="#D9D2C5" opacity=".7"/>
+  <rect x="80" y="132" width="8" height="70" fill="#D9D2C5" opacity=".35"/>
+  <rect x="1112" y="132" width="8" height="70" fill="#D9D2C5" opacity=".35"/>
+
+  <g transform="translate(90,150) scale(0.56)">
+    <path d="M250,96 L350,96 C378,96 396,104 410,116 L470,178 L438,286 L398,270 L398,560 Q398,584 374,584 L226,584 Q202,584 202,560 L202,270 L162,286 L130,178 L190,116 C204,104 222,96 250,96 Z" fill="#E8E2D4" stroke="#C9C0AC" stroke-width="4"/>
+    <rect x="120" y="300" width="380" height="70" fill="#B4552D" opacity=".92" clip-path="none"/>
+    <path d="M250,96 C282,140 318,140 350,96 C318,114 282,114 250,96 Z" fill="#12100E"/>
+    <text x="300" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="120" font-weight="700" fill="#2A2620">94</text>
+  </g>
+  <g transform="translate(430,150) scale(0.56)">
+    <path d="M250,96 L350,96 C378,96 396,104 410,116 L470,178 L438,286 L398,270 L398,560 Q398,584 374,584 L226,584 Q202,584 202,560 L202,270 L162,286 L130,178 L190,116 C204,104 222,96 250,96 Z" fill="#2C3A2E" stroke="#1C2620" stroke-width="4"/>
+    <path d="M250,96 C282,140 318,140 350,96 C318,114 282,114 250,96 Z" fill="#F5F1E8"/>
+    <text x="300" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="120" font-weight="700" fill="#E8DFC8">02</text>
+  </g>
+  <g transform="translate(770,150) scale(0.56)">
+    <path d="M250,96 L350,96 C378,96 396,104 410,116 L470,178 L438,286 L398,270 L398,560 Q398,584 374,584 L226,584 Q202,584 202,560 L202,270 L162,286 L130,178 L190,116 C204,104 222,96 250,96 Z" fill="#F0EBDF" stroke="#CFC7B4" stroke-width="4"/>
+    <path d="M250 96 V584 M350 96 V584" stroke="#B4552D" stroke-width="10" opacity=".85"/>
+    <path d="M250,96 C282,140 318,140 350,96 C318,114 282,114 250,96 Z" fill="#B4552D"/>
+    <text x="300" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="120" font-weight="700" fill="#B4552D">88</text>
+  </g>
+
+  <text x="70" y="596" font-family="Consolas, monospace" font-size="22" fill="#D9D2C5" letter-spacing="4">ALL-KITS · KALLIO · THREE SHIRTS, ONE RAIL</text>
+</svg>

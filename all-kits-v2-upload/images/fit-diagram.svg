@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" role="img" aria-labelledby="ft fd">
+  <title id="ft">How to measure a shirt flat</title>
+  <desc id="fd">A shirt outline with two arrows: one across the chest, one down the body, with labels in centimetres.</desc>
+  <rect width="700" height="520" fill="#F5F1E8"/>
+  <g transform="translate(60,40) scale(0.78)">
+    <path d="M250,96 L350,96 C378,96 396,104 410,116 L470,178 L438,286 L398,270 L398,560 Q398,584 374,584 L226,584 Q202,584 202,560 L202,270 L162,286 L130,178 L190,116 C204,104 222,96 250,96 Z" fill="#FFFFFF" stroke="#12100E" stroke-width="3"/>
+    <path d="M250,96 C282,140 318,140 350,96" fill="none" stroke="#B4552D" stroke-width="4"/>
+  </g>
+  <g stroke="#B4552D" stroke-width="3" fill="none">
+    <path d="M196 254 H420"/>
+    <path d="M196 244 V264 M420 244 V264"/>
+    <path d="M470 120 V450"/>
+    <path d="M460 120 H480 M460 450 H480"/>
+  </g>
+  <text x="308" y="240" text-anchor="middle" font-family="Consolas, monospace" font-size="18" fill="#B4552D">chest, flat</text>
+  <text x="500" y="290" font-family="Consolas, monospace" font-size="18" fill="#B4552D">length</text>
+  <text x="60" y="486" font-family="Consolas, monospace" font-size="16" fill="#7A7568">measured on a table, not on a body</text>
+</svg>
